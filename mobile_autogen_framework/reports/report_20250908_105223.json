@@ -1,0 +1,72 @@
+{
+  "summary": {
+    "feature_request": "Test search functionality of Blinkit app with comprehensive coverage",
+    "app_name": "Blinkit",
+    "total_tests": 2,
+    "passed_tests": 1,
+    "failed_tests": 1,
+    "success_rate": 50.0,
+    "feature_completion": 0.0,
+    "avg_execution_time": 73.0554445,
+    "session_id": "20250908_105223"
+  },
+  "detailed_results": [
+    {
+      "test_number": "1",
+      "test_name": "Comprehensive search workflow with cart integration",
+      "app_name": "Blinkit",
+      "priority": "HIGH",
+      "category": "functional",
+      "feature": "search",
+      "goal_steps": [
+        "1. Launch the app and wait for splash screen to complete",
+        "2. Verify home dashboard loads with all navigation elements",
+        "3. Locate search bar at top of screen with placeholder text",
+        "4. Tap search bar and verify keyboard activation",
+        "5. Type first character 'M' and observe suggestions",
+        "6. Continue typing 'Milk' character by character",
+        "7. Verify auto-suggestions update dynamically",
+        "8. Select 'Milk' from suggestions or press search",
+        "9. Verify search results page loads with products",
+        "10. Scroll through results and verify product details",
+        "11. Select a specific milk product from results",
+        "12. Verify product detail page opens",
+        "13. Tap 'Add to Cart' button",
+        "14. Verify cart icon updates with item count",
+        "15. Navigate to cart and verify item details",
+        "16. Verify price calculations are correct",
+        "17. Return to search and test filter functionality"
+      ],
+      "expected": "Complete search-to-cart workflow succeeds with accurate product discovery, cart updates, and price calculations",
+      "prerequisites": "App installed, network connectivity, location services enabled, empty cart",
+      "success": true,
+      "output": "Successfully launched app, searched for 'Milk', verified results, selected a product, and added it to the cart. However, filter options were not visible on the current screen, so 'test filters' could not be performed.",
+      "error": null,
+      "execution_time": 146.110889,
+      "evidence": {
+        "pre_screenshot": "evidence\\session_20250908_105223\\test_1_pre_test_105223.png",
+        "post_screenshot": "evidence\\session_20250908_105223\\test_1_post_test_105455.png",
+        "device_info": {
+          "model": "SM-A127F",
+          "android_version": "13",
+          "resolution": "Physical size: 720x1600"
+        }
+      },
+      "timestamp": "2025-09-08T10:54:57.480710"
+    },
+    {
+      "test_number": "2",
+      "test_name": "Advanced search features and edge case handling",
+      "success": false,
+      "error": "Error in step 'execute_task': 1 validation error for CodeActResultEvent\nsteps\n  Input should be a valid integer [type=int_type, input_value=[], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.11/v/int_type",
+      "execution_time": 0,
+      "timestamp": "2025-09-08T10:59:44.047579"
+    }
+  ],
+  "device_info": {
+    "model": "SM-A127F",
+    "android_version": "13",
+    "resolution": "Physical size: 720x1600"
+  },
+  "evidence_location": "evidence\\session_20250908_105223"
+}

@@ -1,0 +1,153 @@
+2025-09-15 11:34:49,613 - INFO - Enhanced AutoGen Framework starting...
+2025-09-15 11:35:01,848 - INFO - HTTP Request: GET https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp "HTTP/1.1 200 OK"
+2025-09-15 11:35:01,906 - INFO - Starting collaborative testing: Test search functionality and filters in the Blinkit grocery delivery app
+2025-09-15 11:35:03,073 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:35:06,455 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:35:06,461 - INFO - AFC remote call 1 is done.
+2025-09-15 11:35:07,621 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:35:20,271 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:35:20,273 - INFO - AFC remote call 1 is done.
+2025-09-15 11:35:21,396 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:35:44,917 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:35:44,936 - INFO - AFC remote call 1 is done.
+2025-09-15 11:35:46,068 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:35:59,855 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:35:59,860 - INFO - AFC remote call 1 is done.
+2025-09-15 11:36:01,038 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:36:10,674 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:36:10,679 - INFO - AFC remote call 1 is done.
+2025-09-15 11:36:12,142 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:36:16,766 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:36:16,768 - INFO - AFC remote call 1 is done.
+2025-09-15 11:36:18,050 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:36:30,818 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:36:30,822 - INFO - AFC remote call 1 is done.
+2025-09-15 11:36:31,978 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:36:52,575 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:36:52,577 - INFO - AFC remote call 1 is done.
+2025-09-15 11:36:53,943 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:36:57,193 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:36:57,200 - INFO - AFC remote call 1 is done.
+2025-09-15 11:36:58,589 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:37:06,970 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:37:06,975 - INFO - AFC remote call 1 is done.
+2025-09-15 11:37:08,121 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:37:12,082 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:37:12,085 - INFO - AFC remote call 1 is done.
+2025-09-15 11:37:13,220 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:37:25,058 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:37:25,059 - INFO - AFC remote call 1 is done.
+2025-09-15 11:37:26,184 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:37:31,931 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:37:31,937 - INFO - AFC remote call 1 is done.
+2025-09-15 11:37:33,081 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:37:41,183 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:37:41,201 - INFO - AFC remote call 1 is done.
+2025-09-15 11:37:42,373 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:37:47,621 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:37:47,626 - INFO - AFC remote call 1 is done.
+2025-09-15 11:37:47,637 - INFO - Planning phase completed successfully
+2025-09-15 11:37:47,648 - INFO - Executing 5 test cases
+2025-09-15 11:37:47,649 - INFO - Executing test: COLLABORATIVE TESTING INITIATION
+
+REQUEST Test search functionality and filters in the Blinkit gro
+2025-09-15 11:37:50,409 - INFO - Screenshot saved: evidence\test_3037_before.png
+2025-09-15 11:37:55,450 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:38:02,410 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:38:15,293 - INFO - Screenshot saved: evidence\test_3037_after.png
+2025-09-15 11:38:18,009 - INFO - Executing test: STRATEGY ANALYSIS For testing the search functionality and filters in the Blinkit grocery delivery
+2025-09-15 11:38:18,866 - INFO - Screenshot saved: evidence\test_2921_before.png
+2025-09-15 11:38:21,530 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:38:28,845 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:38:38,509 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:38:44,786 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:38:51,228 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:38:58,291 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:39:04,904 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:39:14,738 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:39:21,540 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:39:28,563 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:39:38,320 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:39:44,324 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:39:50,519 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:39:56,613 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:40:03,791 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:40:11,988 - INFO - Screenshot saved: evidence\test_2921_after.png
+2025-09-15 11:40:14,647 - INFO - Executing test: Search History - Stores Search Queries
+2025-09-15 11:40:15,506 - INFO - Screenshot saved: evidence\test_1165_before.png
+2025-09-15 11:40:18,036 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:40:27,847 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:40:33,358 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:40:39,487 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:40:45,552 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:40:51,913 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:40:58,005 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:41:04,283 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:41:10,456 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:41:16,886 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:41:23,116 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:41:28,128 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:41:34,070 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:41:40,912 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:41:46,810 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:41:55,087 - INFO - Screenshot saved: evidence\test_1165_after.png
+2025-09-15 11:41:57,742 - INFO - Executing test: STRATEGY ANALYSIS Based on the ProgressTrackers feedback we need to address the identified gaps i
+2025-09-15 11:41:58,609 - INFO - Screenshot saved: evidence\test_4197_before.png
+2025-09-15 11:42:01,546 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:42:10,959 - INFO - Screenshot saved: evidence\test_4197_after.png
+2025-09-15 11:42:13,628 - INFO - Executing test: Search History - Clears Search History
+2025-09-15 11:42:14,463 - INFO - Screenshot saved: evidence\test_2327_before.png
+2025-09-15 11:42:17,084 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:42:23,726 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:42:30,371 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:42:38,449 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:42:43,483 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:42:49,220 - INFO - Screenshot saved: evidence\test_2327_after.png
+2025-09-15 11:42:51,893 - INFO - Test execution completed: 5 tests executed
+2025-09-15 11:42:53,075 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:42:58,225 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:42:58,231 - INFO - AFC remote call 1 is done.
+2025-09-15 11:42:59,434 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:43:06,651 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:43:06,657 - INFO - AFC remote call 1 is done.
+2025-09-15 11:43:07,881 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:43:13,402 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:43:13,410 - INFO - AFC remote call 1 is done.
+2025-09-15 11:43:14,654 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:43:17,178 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:43:17,184 - INFO - AFC remote call 1 is done.
+2025-09-15 11:43:18,411 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:43:21,817 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:43:21,822 - INFO - AFC remote call 1 is done.
+2025-09-15 11:43:23,055 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:43:25,509 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:43:25,512 - INFO - AFC remote call 1 is done.
+2025-09-15 11:43:26,753 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:43:32,366 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:43:32,369 - INFO - AFC remote call 1 is done.
+2025-09-15 11:43:33,564 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:43:36,598 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:43:36,602 - INFO - AFC remote call 1 is done.
+2025-09-15 11:43:37,887 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:43:41,614 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:43:41,621 - INFO - AFC remote call 1 is done.
+2025-09-15 11:43:42,866 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:43:48,199 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:43:48,205 - INFO - AFC remote call 1 is done.
+2025-09-15 11:43:49,453 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:43:52,432 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:43:52,436 - INFO - AFC remote call 1 is done.
+2025-09-15 11:43:53,633 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:44:02,039 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:44:02,045 - INFO - AFC remote call 1 is done.
+2025-09-15 11:44:03,235 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:44:06,659 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:44:06,664 - INFO - AFC remote call 1 is done.
+2025-09-15 11:44:07,937 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:44:15,417 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:44:15,429 - INFO - AFC remote call 1 is done.
+2025-09-15 11:44:16,620 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-15 11:44:19,729 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-15 11:44:19,736 - INFO - AFC remote call 1 is done.
+2025-09-15 11:44:19,749 - INFO - Analysis phase completed successfully
+2025-09-15 11:44:19,761 - INFO - Comprehensive report saved: reports\collaborative_test_report_20250915_114419.json

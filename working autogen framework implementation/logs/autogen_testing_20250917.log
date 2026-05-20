@@ -1,0 +1,666 @@
+2025-09-17 10:57:05,447 - INFO - Enhanced AutoGen Framework starting with Groq API...
+2025-09-17 10:57:06,037 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-09-17 10:58:50,101 - INFO - Enhanced AutoGen Framework starting with Groq API...
+2025-09-17 10:58:50,732 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-09-17 11:00:11,683 - INFO - Enhanced AutoGen Framework starting with Groq API...
+2025-09-17 11:00:12,418 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:00:22,275 - INFO - Starting collaborative testing: Test search functionality and filters in the Blinkit grocery delivery app
+2025-09-17 11:00:24,555 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:00:24,592 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:00:26,535 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:00:26,539 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:00:28,039 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:00:28,042 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:00:28,875 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:00:28,876 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:00:30,300 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:00:30,302 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:00:31,552 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:00:31,555 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:00:31,691 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 11:00:31,691 - INFO - Retrying request to /chat/completions in 4.000000 seconds
+2025-09-17 11:00:37,912 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:00:37,917 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:00:38,079 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 11:00:38,081 - INFO - Retrying request to /chat/completions in 19.000000 seconds
+2025-09-17 11:00:59,558 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:00:59,563 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:00:59,736 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 11:00:59,738 - INFO - Retrying request to /chat/completions in 22.000000 seconds
+2025-09-17 11:01:23,219 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:01:23,220 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:01:23,371 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 11:01:23,371 - INFO - Retrying request to /chat/completions in 24.000000 seconds
+2025-09-17 11:01:49,276 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:01:49,278 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:01:49,458 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 11:01:49,459 - INFO - Retrying request to /chat/completions in 26.000000 seconds
+2025-09-17 11:02:17,298 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:02:17,300 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:02:17,518 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 11:02:17,519 - INFO - Retrying request to /chat/completions in 29.000000 seconds
+2025-09-17 11:02:49,814 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:02:49,816 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:02:50,008 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 11:02:50,010 - INFO - Retrying request to /chat/completions in 33.000000 seconds
+2025-09-17 11:03:25,776 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:03:25,782 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:03:25,968 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 11:03:25,969 - INFO - Retrying request to /chat/completions in 37.000000 seconds
+2025-09-17 11:04:05,464 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:04:05,468 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:04:05,663 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 11:04:05,664 - INFO - Retrying request to /chat/completions in 39.000000 seconds
+2025-09-17 11:04:46,748 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:04:46,750 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:04:46,752 - INFO - Planning phase completed successfully
+2025-09-17 11:04:46,754 - INFO - Executing 5 test cases
+2025-09-17 11:04:46,755 - INFO - Executing test: Search Functionality and Filter Testing
+2025-09-17 11:04:49,456 - INFO - Screenshot saved: evidence\test_8605_before.png
+2025-09-17 11:04:49,950 - ERROR - Test execution failed: 'GroqLLMWrapper' object has no attribute 'class_name'
+2025-09-17 11:04:52,684 - INFO - Screenshot saved: evidence\test_8605_error.png
+2025-09-17 11:04:55,291 - INFO - Executing test: Edge Case Testing and Integration with Other App Features
+2025-09-17 11:04:58,075 - INFO - Screenshot saved: evidence\test_6588_before.png
+2025-09-17 11:04:58,590 - ERROR - Test execution failed: 'GroqLLMWrapper' object has no attribute 'class_name'
+2025-09-17 11:05:01,417 - INFO - Screenshot saved: evidence\test_6588_error.png
+2025-09-17 11:05:03,945 - INFO - Executing test: COLLABORATIVE TESTING INITIATION
+
+REQUEST Test search functionality and filters in the Blinkit gro
+2025-09-17 11:05:06,626 - INFO - Screenshot saved: evidence\test_7469_before.png
+2025-09-17 11:05:06,627 - ERROR - Test execution failed: 'GroqLLMWrapper' object has no attribute 'class_name'
+2025-09-17 11:05:09,341 - INFO - Screenshot saved: evidence\test_7469_error.png
+2025-09-17 11:05:11,905 - INFO - Executing test: STRATEGY ANALYSIS For testing the search functionality and filters in the Blinkit grocery delivery
+2025-09-17 11:05:14,884 - INFO - Screenshot saved: evidence\test_2577_before.png
+2025-09-17 11:05:14,885 - ERROR - Test execution failed: 'GroqLLMWrapper' object has no attribute 'class_name'
+2025-09-17 11:05:17,899 - INFO - Screenshot saved: evidence\test_2577_error.png
+2025-09-17 11:05:20,453 - INFO - Executing test: EVIDENCE REQUIREMENTS
+SCREENSHOTS Capture screenshots of search results for valid and invalid sear
+2025-09-17 11:05:23,227 - INFO - Screenshot saved: evidence\test_3363_before.png
+2025-09-17 11:05:23,232 - ERROR - Test execution failed: 'GroqLLMWrapper' object has no attribute 'class_name'
+2025-09-17 11:05:25,951 - INFO - Screenshot saved: evidence\test_3363_error.png
+2025-09-17 11:05:28,522 - INFO - Test execution completed: 5 tests executed
+2025-09-17 11:05:29,735 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:05:29,736 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:05:31,696 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:05:31,699 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:05:33,444 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:05:33,446 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:05:34,676 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:05:34,677 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:05:36,103 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:05:36,104 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:05:36,247 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 11:05:36,249 - INFO - Retrying request to /chat/completions in 17.000000 seconds
+2025-09-17 11:05:54,683 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:05:54,689 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:05:54,846 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 11:05:54,848 - INFO - Retrying request to /chat/completions in 18.000000 seconds
+2025-09-17 11:06:15,060 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:06:15,062 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:06:15,251 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 11:06:15,252 - INFO - Retrying request to /chat/completions in 24.000000 seconds
+2025-09-17 11:06:41,369 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:06:41,373 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:06:41,574 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 11:06:41,576 - INFO - Retrying request to /chat/completions in 26.000000 seconds
+2025-09-17 11:07:08,992 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:07:08,995 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:07:09,247 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 11:07:09,247 - INFO - Retrying request to /chat/completions in 28.000000 seconds
+2025-09-17 11:07:39,088 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:07:39,092 - WARNING - Model llama-3.3-70b-versatile is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:07:39,295 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 11:07:39,297 - ERROR - Analysis phase failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01j6ecrvm3egeb3ssbd0bfnqkf` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 97037, Requested 7489. Please try again in 1h5m10.259s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2025-09-17 11:07:39,305 - INFO - Comprehensive report saved: reports\collaborative_test_report_20250917_110739.json
+2025-09-17 11:10:00,318 - INFO - Enhanced AutoGen Framework starting with Groq API...
+2025-09-17 11:10:01,029 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:10:10,862 - INFO - Starting collaborative testing: Test search functionality and filters in the Blinkit grocery delivery app
+2025-09-17 11:10:12,497 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:10:12,531 - WARNING - Model openai/gpt-oss-20b is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:10:14,885 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:10:14,890 - WARNING - Model openai/gpt-oss-20b is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:10:16,740 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:10:16,742 - WARNING - Model openai/gpt-oss-20b is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:10:16,917 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 11:10:16,918 - INFO - Retrying request to /chat/completions in 42.000000 seconds
+2025-09-17 11:11:00,074 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:11:00,075 - WARNING - Model openai/gpt-oss-20b is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:11:00,268 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 11:11:00,270 - INFO - Retrying request to /chat/completions in 44.000000 seconds
+2025-09-17 11:11:46,806 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:11:46,808 - WARNING - Model openai/gpt-oss-20b is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:11:46,971 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 11:11:46,973 - ERROR - Planning phase failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01j6ecrvm3egeb3ssbd0bfnqkf` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 9796, Requested 7420. Please try again in 1m9.1245s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2025-09-17 11:11:46,977 - INFO - Executing 5 test cases
+2025-09-17 11:11:46,977 - INFO - Executing test: COLLABORATIVE TESTING INITIATION
+
+REQUEST Test search functionality and filters in the Blinkit gro
+2025-09-17 11:11:49,722 - INFO - Screenshot saved: evidence\test_9471_before.png
+2025-09-17 11:11:49,725 - ERROR - Test execution failed: 'GroqLLMWrapper' object has no attribute 'class_name'
+2025-09-17 11:11:52,465 - INFO - Screenshot saved: evidence\test_9471_error.png
+2025-09-17 11:11:55,061 - INFO - Executing test: STRATEGY ANALYSIS  
+For testing the search functionality and filters in the Blinkit grocery del
+2025-09-17 11:11:57,787 - INFO - Screenshot saved: evidence\test_0279_before.png
+2025-09-17 11:11:57,789 - ERROR - Test execution failed: 'GroqLLMWrapper' object has no attribute 'class_name'
+2025-09-17 11:12:00,512 - INFO - Screenshot saved: evidence\test_0279_error.png
+2025-09-17 11:12:03,083 - INFO - Executing test: EVIDENCE SPECIALIST  Guidance  Checklist
+
+---
+
+ EVIDENCE REQUIREMENTS
+
+ Test Case  SCREENS
+2025-09-17 11:12:05,813 - INFO - Screenshot saved: evidence\test_0204_before.png
+2025-09-17 11:12:05,815 - ERROR - Test execution failed: 'GroqLLMWrapper' object has no attribute 'class_name'
+2025-09-17 11:12:08,552 - INFO - Screenshot saved: evidence\test_0204_error.png
+2025-09-17 11:12:11,112 - INFO - Executing test: COVERAGE STATUS
+
+ COMPLETED  
+- Search Bar  Text Input Handling ASCII  Unicode  
+- Sea
+2025-09-17 11:12:13,858 - INFO - Screenshot saved: evidence\test_9201_before.png
+2025-09-17 11:12:13,861 - ERROR - Test execution failed: 'GroqLLMWrapper' object has no attribute 'class_name'
+2025-09-17 11:12:16,556 - INFO - Screenshot saved: evidence\test_9201_error.png
+2025-09-17 11:12:19,128 - INFO - Executing test: COMPREHENSIVE TEST REPORT  
+Blinkit Grocery Delivery App  Search  Filters  
+Prepared for P
+2025-09-17 11:12:21,903 - INFO - Screenshot saved: evidence\test_1039_before.png
+2025-09-17 11:12:21,904 - ERROR - Test execution failed: 'GroqLLMWrapper' object has no attribute 'class_name'
+2025-09-17 11:12:24,612 - INFO - Screenshot saved: evidence\test_1039_error.png
+2025-09-17 11:12:27,198 - INFO - Test execution completed: 5 tests executed
+2025-09-17 11:12:28,364 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:12:28,365 - WARNING - Model openai/gpt-oss-20b is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:12:28,529 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 11:12:28,530 - INFO - Retrying request to /chat/completions in 3.000000 seconds
+2025-09-17 11:12:33,637 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:12:33,640 - WARNING - Model openai/gpt-oss-20b is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:12:33,816 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 11:12:33,817 - INFO - Retrying request to /chat/completions in 42.000000 seconds
+2025-09-17 11:13:17,690 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 11:13:17,694 - WARNING - Model openai/gpt-oss-20b is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 11:13:17,884 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 11:13:17,885 - INFO - Retrying request to /chat/completions in 49.000000 seconds
+2025-09-17 11:13:50,307 - INFO - Enhanced AutoGen Framework starting with Groq API...
+2025-09-17 11:13:51,052 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:13:26,197 - INFO - Enhanced AutoGen Framework starting with Groq API...
+2025-09-17 12:13:27,001 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:13:38,015 - INFO - Starting collaborative testing: Test search functionality and filters in the Blinkit grocery delivery app
+2025-09-17 12:13:39,624 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:13:39,640 - WARNING - Model openai/gpt-oss-20b is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 12:13:42,828 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:13:42,832 - WARNING - Model openai/gpt-oss-20b is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 12:13:42,980 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:13:42,981 - INFO - Retrying request to /chat/completions in 9.000000 seconds
+2025-09-17 12:13:53,728 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:13:53,733 - WARNING - Model openai/gpt-oss-20b is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 12:13:53,916 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:13:53,917 - INFO - Retrying request to /chat/completions in 51.000000 seconds
+2025-09-17 12:14:46,478 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:14:46,480 - WARNING - Model openai/gpt-oss-20b is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 12:14:46,658 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:14:46,660 - INFO - Retrying request to /chat/completions in 54.000000 seconds
+2025-09-17 12:15:42,867 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:15:42,878 - WARNING - Model openai/gpt-oss-20b is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 12:15:43,074 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 413 Payload Too Large"
+2025-09-17 12:15:43,078 - ERROR - Planning phase failed: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01j6ecrvm3egeb3ssbd0bfnqkf` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8005, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2025-09-17 12:15:43,082 - INFO - Executing 5 test cases
+2025-09-17 12:15:43,083 - INFO - Executing test: COLLABORATIVE TESTING INITIATION
+
+REQUEST Test search functionality and filters in the Blinkit gro
+2025-09-17 12:15:45,924 - INFO - Screenshot saved: evidence\test_6416_before.png
+2025-09-17 12:15:45,926 - ERROR - Test execution failed: 'str' object is not callable
+2025-09-17 12:15:48,636 - INFO - Screenshot saved: evidence\test_6416_error.png
+2025-09-17 12:15:51,241 - INFO - Executing test: STRATEGY ANALYSIS  
+For testing the search functionality and filters in the Blinkit grocery del
+2025-09-17 12:15:53,951 - INFO - Screenshot saved: evidence\test_8634_before.png
+2025-09-17 12:15:53,954 - ERROR - Test execution failed: 'str' object is not callable
+2025-09-17 12:15:56,645 - INFO - Screenshot saved: evidence\test_8634_error.png
+2025-09-17 12:15:59,248 - INFO - Executing test: EVIDENCE SPECIALIST  RESPONSE
+
+---
+
+ EVIDENCE REQUIREMENTS
+SCREENSHOTS  
+- Search Bar
+2025-09-17 12:16:02,219 - INFO - Screenshot saved: evidence\test_5135_before.png
+2025-09-17 12:16:02,220 - ERROR - Test execution failed: 'str' object is not callable
+2025-09-17 12:16:04,874 - INFO - Screenshot saved: evidence\test_5135_error.png
+2025-09-17 12:16:07,401 - INFO - Executing test: COVERAGE STATUS
+
+ COMPLETED  
+- Search Bar basic special chars empty query  
+- Autocom
+2025-09-17 12:16:10,108 - INFO - Screenshot saved: evidence\test_0001_before.png
+2025-09-17 12:16:10,110 - ERROR - Test execution failed: 'str' object is not callable
+2025-09-17 12:16:12,841 - INFO - Screenshot saved: evidence\test_0001_error.png
+2025-09-17 12:16:15,428 - INFO - Executing test: COMPREHENSIVE TEST REPORT
+
+---
+
+ EXECUTIVE SUMMARY
+
+- Feature status  
+  - Search bar
+2025-09-17 12:16:18,162 - INFO - Screenshot saved: evidence\test_6043_before.png
+2025-09-17 12:16:18,163 - ERROR - Test execution failed: 'str' object is not callable
+2025-09-17 12:16:22,171 - INFO - Screenshot saved: evidence\test_6043_error.png
+2025-09-17 12:16:25,015 - INFO - Test execution completed: 5 tests executed
+2025-09-17 12:16:25,952 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:16:25,953 - WARNING - Model openai/gpt-oss-20b is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 12:16:28,183 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:16:28,186 - WARNING - Model openai/gpt-oss-20b is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 12:16:28,324 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:16:28,325 - INFO - Retrying request to /chat/completions in 35.000000 seconds
+2025-09-17 12:17:05,258 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:17:05,259 - WARNING - Model openai/gpt-oss-20b is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 12:17:05,455 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:17:05,455 - INFO - Retrying request to /chat/completions in 50.000000 seconds
+2025-09-17 12:17:56,684 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:17:56,688 - WARNING - Model openai/gpt-oss-20b is not found. The cost will be 0. In your config_list, add field {"price" : [prompt_price_per_1k, completion_token_price_per_1k]} for customized pricing.
+2025-09-17 12:17:56,877 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:17:56,877 - INFO - Retrying request to /chat/completions in 48.000000 seconds
+2025-09-17 12:22:23,758 - INFO - Enhanced AutoGen Framework starting with Groq API...
+2025-09-17 12:22:24,475 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:22:35,230 - INFO - Starting collaborative testing: Test search functionality and filters in the Blinkit grocery delivery app
+2025-09-17 12:22:37,088 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:22:39,917 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:22:40,084 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:22:40,085 - INFO - Retrying request to /chat/completions in 5.000000 seconds
+2025-09-17 12:22:46,468 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:22:46,614 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:22:46,614 - INFO - Retrying request to /chat/completions in 45.000000 seconds
+2025-09-17 12:23:33,168 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:23:33,362 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:23:33,363 - INFO - Retrying request to /chat/completions in 49.000000 seconds
+2025-09-17 12:24:24,596 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:24:24,815 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:24:24,820 - ERROR - Planning phase failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01j6ecrvm3egeb3ssbd0bfnqkf` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 9363, Requested 7423. Please try again in 1m5.894999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2025-09-17 12:24:24,825 - INFO - Executing 5 test cases
+2025-09-17 12:24:24,826 - INFO - Executing test: TC_EC_04 – Search Log Privacy
+2025-09-17 12:24:27,529 - INFO - Screenshot saved: evidence\test_0486_before.png
+2025-09-17 12:24:27,532 - ERROR - Test execution failed: 'str' object is not callable
+2025-09-17 12:24:30,342 - INFO - Screenshot saved: evidence\test_0486_error.png
+2025-09-17 12:24:32,926 - INFO - Executing test: COLLABORATIVE TESTING INITIATION
+
+REQUEST Test search functionality and filters in the Blinkit gro
+2025-09-17 12:24:35,665 - INFO - Screenshot saved: evidence\test_8507_before.png
+2025-09-17 12:24:35,666 - ERROR - Test execution failed: 'str' object is not callable
+2025-09-17 12:24:38,367 - INFO - Screenshot saved: evidence\test_8507_error.png
+2025-09-17 12:24:40,912 - INFO - Executing test: STRATEGY ANALYSIS  
+For testing the search functionality and filters in the Blinkit grocery del
+2025-09-17 12:24:43,620 - INFO - Screenshot saved: evidence\test_3212_before.png
+2025-09-17 12:24:43,623 - ERROR - Test execution failed: 'str' object is not callable
+2025-09-17 12:24:46,346 - INFO - Screenshot saved: evidence\test_3212_error.png
+2025-09-17 12:24:48,949 - INFO - Executing test: EVIDENCE SPECIALIST  Evidence Requirements  Analysis for Blinkit Search  Filters
+
+---
+
+ EV
+2025-09-17 12:24:51,692 - INFO - Screenshot saved: evidence\test_2255_before.png
+2025-09-17 12:24:51,693 - ERROR - Test execution failed: 'str' object is not callable
+2025-09-17 12:24:54,610 - INFO - Screenshot saved: evidence\test_2255_error.png
+2025-09-17 12:24:57,236 - INFO - Executing test: COVERAGE STATUS
+
+ COMPLETED  
+- Search Bar  Valid Text Entry TC_SB_01  
+- Search Bar
+2025-09-17 12:25:00,168 - INFO - Screenshot saved: evidence\test_1597_before.png
+2025-09-17 12:25:00,169 - ERROR - Test execution failed: 'str' object is not callable
+2025-09-17 12:25:02,889 - INFO - Screenshot saved: evidence\test_1597_error.png
+2025-09-17 12:25:05,484 - INFO - Test execution completed: 5 tests executed
+2025-09-17 12:25:06,450 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:25:07,978 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:25:08,233 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:25:08,234 - INFO - Retrying request to /chat/completions in 24.000000 seconds
+2025-09-17 12:25:34,036 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:25:34,315 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:25:34,316 - INFO - Retrying request to /chat/completions in 40.000000 seconds
+2025-09-17 12:26:15,349 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:26:15,524 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:26:15,525 - INFO - Retrying request to /chat/completions in 37.000000 seconds
+2025-09-17 12:26:54,546 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:26:54,756 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:26:54,758 - INFO - Retrying request to /chat/completions in 56.000000 seconds
+2025-09-17 12:27:51,914 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:27:52,093 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:27:52,094 - INFO - Retrying request to /chat/completions in 52.000000 seconds
+2025-09-17 12:28:45,498 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:28:45,747 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:28:45,748 - INFO - Retrying request to /chat/completions in 60.000000 seconds
+2025-09-17 12:29:46,044 - INFO - Enhanced AutoGen Framework starting with Groq API...
+2025-09-17 12:29:46,689 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:29:57,056 - INFO - Starting collaborative testing: Test search functionality and filters in the Blinkit grocery delivery app
+2025-09-17 12:29:58,831 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:30:01,584 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:30:01,741 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:30:01,742 - INFO - Retrying request to /chat/completions in 4.000000 seconds
+2025-09-17 12:30:08,016 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:30:08,200 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:30:08,201 - INFO - Retrying request to /chat/completions in 57.000000 seconds
+2025-09-17 12:31:06,541 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:31:06,712 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:31:06,714 - INFO - Retrying request to /chat/completions in 54.000000 seconds
+2025-09-17 12:32:02,923 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:32:03,127 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 413 Payload Too Large"
+2025-09-17 12:32:03,128 - ERROR - Planning phase failed: Error code: 413 - {'error': {'message': 'Request too large for model `openai/gpt-oss-20b` in organization `org_01j6ecrvm3egeb3ssbd0bfnqkf` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8231, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2025-09-17 12:32:03,130 - INFO - Executing 5 test cases
+2025-09-17 12:32:03,130 - INFO - Executing test: COLLABORATIVE TESTING INITIATION
+
+REQUEST Test search functionality and filters in the Blinkit gro
+2025-09-17 12:32:05,810 - INFO - Screenshot saved: evidence\test_7041_before.png
+2025-09-17 12:32:05,813 - ERROR - Test execution failed: 'str' object is not callable
+2025-09-17 12:32:08,583 - INFO - Screenshot saved: evidence\test_7041_error.png
+2025-09-17 12:32:11,226 - INFO - Executing test: STRATEGY ANALYSIS  
+For testing the search functionality and filters in the Blinkit grocery del
+2025-09-17 12:32:13,960 - INFO - Screenshot saved: evidence\test_9053_before.png
+2025-09-17 12:32:13,961 - ERROR - Test execution failed: 'str' object is not callable
+2025-09-17 12:32:16,661 - INFO - Screenshot saved: evidence\test_9053_error.png
+2025-09-17 12:32:19,258 - INFO - Executing test: EvidenceSpecialist
+
+---
+
+ EVIDENCE REQUIREMENTS
+
+ Test Case  SCREENSHOTS  LOGS
+2025-09-17 12:32:22,374 - INFO - Screenshot saved: evidence\test_8648_before.png
+2025-09-17 12:32:22,375 - ERROR - Test execution failed: 'str' object is not callable
+2025-09-17 12:32:25,365 - INFO - Screenshot saved: evidence\test_8648_error.png
+2025-09-17 12:32:30,796 - INFO - Screenshot saved: evidence\test_7378_before.png
+2025-09-17 12:32:30,797 - ERROR - Test execution failed: 'str' object is not callable
+2025-09-17 12:32:33,503 - INFO - Screenshot saved: evidence\test_7378_error.png
+2025-09-17 12:32:36,035 - INFO - Executing test: COMPREHENSIVE TEST REPORT
+
+---
+
+ EXECUTIVE SUMMARY
+
+ Item  Status 
+--------------
+ Fe
+2025-09-17 12:32:38,774 - INFO - Screenshot saved: evidence\test_8374_before.png
+2025-09-17 12:32:38,775 - ERROR - Test execution failed: 'str' object is not callable
+2025-09-17 12:32:41,446 - INFO - Screenshot saved: evidence\test_8374_error.png
+2025-09-17 12:32:44,006 - INFO - Test execution completed: 5 tests executed
+2025-09-17 12:32:44,941 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:32:46,950 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:32:47,145 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:32:47,146 - INFO - Retrying request to /chat/completions in 32.000000 seconds
+2025-09-17 12:33:20,997 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:33:21,165 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:33:21,165 - INFO - Retrying request to /chat/completions in 46.000000 seconds
+2025-09-17 12:34:08,426 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:34:08,700 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:34:08,700 - INFO - Retrying request to /chat/completions in 45.000000 seconds
+2025-09-17 12:34:55,665 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:34:55,854 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:34:55,855 - ERROR - Analysis phase failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01j6ecrvm3egeb3ssbd0bfnqkf` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 9170, Requested 6943. Please try again in 1m0.8535s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2025-09-17 12:34:55,858 - INFO - Comprehensive report saved: reports\collaborative_test_report_20250917_123455.json
+2025-09-17 12:36:01,875 - INFO - Enhanced AutoGen Framework starting with Groq API...
+2025-09-17 12:36:02,529 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:36:12,471 - INFO - Starting collaborative testing: Test search functionality and filters in the Blinkit grocery delivery app
+2025-09-17 12:36:14,022 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:36:16,053 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:36:17,700 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:36:17,884 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:36:17,886 - INFO - Retrying request to /chat/completions in 25.000000 seconds
+2025-09-17 12:36:44,096 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:36:44,269 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:36:44,270 - INFO - Retrying request to /chat/completions in 38.000000 seconds
+2025-09-17 12:37:24,187 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:37:24,406 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:37:24,408 - INFO - Retrying request to /chat/completions in 54.000000 seconds
+2025-09-17 12:38:19,634 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:38:19,829 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:38:19,832 - ERROR - Planning phase failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01j6ecrvm3egeb3ssbd0bfnqkf` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197461, Requested 6570. Please try again in 29m1.2s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2025-09-17 12:38:19,836 - INFO - Executing 5 test cases
+2025-09-17 12:38:19,836 - INFO - Executing test: TESTING REQUEST Test search functionality and filters in the Blinkit grocery delivery app
+
+Strateg
+2025-09-17 12:38:22,583 - INFO - Screenshot saved: evidence\test_8742_before.png
+2025-09-17 12:38:22,587 - ERROR - Test execution failed: 'str' object is not callable
+2025-09-17 12:38:25,304 - INFO - Screenshot saved: evidence\test_8742_error.png
+2025-09-17 12:38:27,893 - INFO - Executing test: STRATEGY ANALYSIS  
+For testing the search functionality and filters in the Blinkit grocery del
+2025-09-17 12:38:30,579 - INFO - Screenshot saved: evidence\test_2561_before.png
+2025-09-17 12:38:30,581 - ERROR - Test execution failed: 'str' object is not callable
+2025-09-17 12:38:33,289 - INFO - Screenshot saved: evidence\test_2561_error.png
+2025-09-17 12:38:35,891 - INFO - Executing test: EVIDENCE SPECIALIST RESPONSE
+
+---
+
+ EVIDENCE REQUIREMENTS
+SCREENSHOTS  
+- Search Input
+2025-09-17 12:38:38,584 - INFO - Screenshot saved: evidence\test_3648_before.png
+2025-09-17 12:38:38,585 - ERROR - Test execution failed: 'str' object is not callable
+2025-09-17 12:38:41,261 - INFO - Screenshot saved: evidence\test_3648_error.png
+2025-09-17 12:38:43,812 - INFO - Executing test: COVERAGE STATUS
+
+ COMPLETED  
+- Search Input Handling valid text special chars whitespa
+2025-09-17 12:38:46,567 - INFO - Screenshot saved: evidence\test_6216_before.png
+2025-09-17 12:38:46,570 - ERROR - Test execution failed: 'str' object is not callable
+2025-09-17 12:38:49,246 - INFO - Screenshot saved: evidence\test_6216_error.png
+2025-09-17 12:38:51,828 - INFO - Executing test: COMPREHENSIVE TEST REPORT
+
+---
+
+ EXECUTIVE SUMMARY
+
+- Feature status Search  Filters
+2025-09-17 12:38:54,515 - INFO - Screenshot saved: evidence\test_0441_before.png
+2025-09-17 12:38:54,516 - ERROR - Test execution failed: 'str' object is not callable
+2025-09-17 12:38:57,211 - INFO - Screenshot saved: evidence\test_0441_error.png
+2025-09-17 12:38:59,759 - INFO - Test execution completed: 5 tests executed
+2025-09-17 12:39:01,027 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:39:01,149 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:39:01,150 - ERROR - Analysis phase failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01j6ecrvm3egeb3ssbd0bfnqkf` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199490, Requested 1907. Please try again in 10m3.382999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2025-09-17 12:39:01,154 - INFO - Comprehensive report saved: reports\collaborative_test_report_20250917_123901.json
+2025-09-17 12:49:35,783 - INFO - Enhanced AutoGen Framework starting...
+2025-09-17 12:49:43,432 - INFO - Starting collaborative testing: Test search functionality and filters in the Blinkit grocery delivery app
+2025-09-17 12:49:45,168 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-17 12:49:45,764 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:49:45,767 - ERROR - Planning phase failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01j6ecrvm3egeb3ssbd0bfnqkf` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199479, Requested 1229. Please try again in 5m5.685s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2025-09-17 12:49:45,769 - INFO - Executing 2 test cases
+2025-09-17 12:49:45,770 - INFO - Executing test: COLLABORATIVE TESTING INITIATION
+
+REQUEST Test search functionality and filters in the Blinkit gro
+2025-09-17 12:49:48,457 - INFO - Screenshot saved: evidence\test_9970_before.png
+2025-09-17 12:49:48,516 - ERROR - Test execution failed: 1 validation error for CodeActResultEvent
+steps
+  Input should be a valid integer [type=int_type, input_value=[], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.11/v/int_type
+2025-09-17 12:49:51,187 - INFO - Screenshot saved: evidence\test_9970_error.png
+2025-09-17 12:49:53,743 - INFO - Executing test: STRATEGY ANALYSIS  
+For testing the search functionality and filters in the Blinkit grocery
+2025-09-17 12:49:56,455 - INFO - Screenshot saved: evidence\test_9153_before.png
+2025-09-17 12:49:56,490 - ERROR - Test execution failed: 1 validation error for CodeActResultEvent
+steps
+  Input should be a valid integer [type=int_type, input_value=[], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.11/v/int_type
+2025-09-17 12:49:59,209 - INFO - Screenshot saved: evidence\test_9153_error.png
+2025-09-17 12:50:01,809 - INFO - Test execution completed: 2 tests executed
+2025-09-17 12:50:02,415 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-17 12:50:02,418 - ERROR - Analysis phase failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01j6ecrvm3egeb3ssbd0bfnqkf` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199441, Requested 752. Please try again in 1m22.977s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2025-09-17 12:50:02,423 - INFO - Comprehensive report saved: reports\collaborative_test_report_20250917_125002.json
+2025-09-17 12:59:17,437 - INFO - Enhanced AutoGen Framework starting...
+2025-09-17 12:59:26,587 - INFO - HTTP Request: GET https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp "HTTP/1.1 200 OK"
+2025-09-17 12:59:26,634 - INFO - Starting collaborative testing: Test search functionality and filters in the Blinkit grocery delivery app
+2025-09-17 12:59:27,765 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 12:59:31,018 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 12:59:31,032 - INFO - AFC remote call 1 is done.
+2025-09-17 12:59:32,196 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 12:59:41,250 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 12:59:41,254 - INFO - AFC remote call 1 is done.
+2025-09-17 12:59:42,433 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 12:59:58,617 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 12:59:58,626 - INFO - AFC remote call 1 is done.
+2025-09-17 12:59:59,795 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:00:04,364 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:00:04,369 - INFO - AFC remote call 1 is done.
+2025-09-17 13:00:05,504 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:00:12,374 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:00:12,377 - INFO - AFC remote call 1 is done.
+2025-09-17 13:00:13,556 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:00:16,773 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:00:16,779 - INFO - AFC remote call 1 is done.
+2025-09-17 13:00:17,927 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:00:23,234 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:00:23,238 - INFO - AFC remote call 1 is done.
+2025-09-17 13:00:24,392 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:00:40,393 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:00:40,414 - INFO - AFC remote call 1 is done.
+2025-09-17 13:00:41,561 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:00:44,490 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:00:44,496 - INFO - AFC remote call 1 is done.
+2025-09-17 13:00:45,646 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:00:52,111 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:00:52,115 - INFO - AFC remote call 1 is done.
+2025-09-17 13:00:53,264 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:00:57,569 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:00:57,574 - INFO - AFC remote call 1 is done.
+2025-09-17 13:00:58,750 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:01:05,645 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:01:05,662 - INFO - AFC remote call 1 is done.
+2025-09-17 13:01:06,809 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:01:18,023 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:01:18,028 - INFO - AFC remote call 1 is done.
+2025-09-17 13:01:19,191 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:01:22,564 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:01:22,570 - INFO - AFC remote call 1 is done.
+2025-09-17 13:01:23,740 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:01:29,324 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:01:29,329 - INFO - AFC remote call 1 is done.
+2025-09-17 13:01:29,342 - INFO - Planning phase completed successfully
+2025-09-17 13:01:29,349 - INFO - Executing 5 test cases
+2025-09-17 13:01:29,350 - INFO - Executing test: No Results - Alternative Suggestions
+2025-09-17 13:01:32,085 - INFO - Screenshot saved: evidence\test_7696_before.png
+2025-09-17 13:01:32,196 - ERROR - Test execution failed: 1 validation error for CodeActResultEvent
+steps
+  Input should be a valid integer [type=int_type, input_value=[], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.11/v/int_type
+2025-09-17 13:01:34,890 - INFO - Screenshot saved: evidence\test_7696_error.png
+2025-09-17 13:01:37,512 - INFO - Executing test: COLLABORATIVE TESTING INITIATION
+
+REQUEST Test search functionality and filters in the Blinkit gro
+2025-09-17 13:01:40,229 - INFO - Screenshot saved: evidence\test_8876_before.png
+2025-09-17 13:01:40,259 - ERROR - Test execution failed: 1 validation error for CodeActResultEvent
+steps
+  Input should be a valid integer [type=int_type, input_value=[], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.11/v/int_type
+2025-09-17 13:01:42,981 - INFO - Screenshot saved: evidence\test_8876_error.png
+2025-09-17 13:01:45,600 - INFO - Executing test: STRATEGY ANALYSIS For testing the search functionality and filters in the Blinkit grocery delivery
+2025-09-17 13:01:48,345 - INFO - Screenshot saved: evidence\test_3867_before.png
+2025-09-17 13:01:48,438 - ERROR - Test execution failed: 1 validation error for CodeActResultEvent
+steps
+  Input should be a valid integer [type=int_type, input_value=[], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.11/v/int_type
+2025-09-17 13:01:51,121 - INFO - Screenshot saved: evidence\test_3867_error.png
+2025-09-17 13:01:53,707 - INFO - Executing test: Okay EvidenceSpecialist has provided excellent feedback significantly enhancing the evidence colle
+2025-09-17 13:01:56,354 - INFO - Screenshot saved: evidence\test_3109_before.png
+2025-09-17 13:01:56,380 - ERROR - Test execution failed: 1 validation error for CodeActResultEvent
+steps
+  Input should be a valid integer [type=int_type, input_value=[], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.11/v/int_type
+2025-09-17 13:01:59,092 - INFO - Screenshot saved: evidence\test_3109_error.png
+2025-09-17 13:02:01,672 - INFO - Executing test: COMPREHENSIVE TEST REPORT
+
+EXECUTIVE SUMMARY
+- Feature status Initial test cases designed for
+2025-09-17 13:02:04,394 - INFO - Screenshot saved: evidence\test_8580_before.png
+2025-09-17 13:02:04,472 - ERROR - Test execution failed: 1 validation error for CodeActResultEvent
+steps
+  Input should be a valid integer [type=int_type, input_value=[], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.11/v/int_type
+2025-09-17 13:02:07,164 - INFO - Screenshot saved: evidence\test_8580_error.png
+2025-09-17 13:08:32,346 - INFO - Enhanced AutoGen Framework starting...
+2025-09-17 13:08:42,887 - INFO - HTTP Request: GET https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp "HTTP/1.1 200 OK"
+2025-09-17 13:08:42,925 - INFO - Starting collaborative testing: Test search functionality and filters in the Blinkit grocery delivery app
+2025-09-17 13:08:44,064 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:08:48,882 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:08:48,889 - INFO - AFC remote call 1 is done.
+2025-09-17 13:08:50,077 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:09:02,859 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:09:02,863 - INFO - AFC remote call 1 is done.
+2025-09-17 13:09:04,036 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:09:13,936 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:09:13,944 - INFO - AFC remote call 1 is done.
+2025-09-17 13:09:15,123 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:09:19,870 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:09:19,875 - INFO - AFC remote call 1 is done.
+2025-09-17 13:09:21,037 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:09:28,891 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:09:28,911 - INFO - AFC remote call 1 is done.
+2025-09-17 13:09:30,137 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:09:35,769 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:09:35,773 - INFO - AFC remote call 1 is done.
+2025-09-17 13:09:36,951 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:09:52,053 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:09:52,058 - INFO - AFC remote call 1 is done.
+2025-09-17 13:09:53,228 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:10:05,493 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:10:05,500 - INFO - AFC remote call 1 is done.
+2025-09-17 13:10:06,683 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:10:11,866 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:10:11,885 - INFO - AFC remote call 1 is done.
+2025-09-17 13:10:13,120 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:10:20,650 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:10:20,658 - INFO - AFC remote call 1 is done.
+2025-09-17 13:10:21,865 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:10:26,768 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:10:26,772 - INFO - AFC remote call 1 is done.
+2025-09-17 13:10:28,003 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:10:36,931 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:10:36,937 - INFO - AFC remote call 1 is done.
+2025-09-17 13:10:38,083 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:10:45,268 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:10:45,273 - INFO - AFC remote call 1 is done.
+2025-09-17 13:10:46,517 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:10:52,598 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:10:52,601 - INFO - AFC remote call 1 is done.
+2025-09-17 13:10:53,738 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:10:57,504 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent "HTTP/1.1 200 OK"
+2025-09-17 13:10:57,509 - INFO - AFC remote call 1 is done.
+2025-09-17 13:10:57,520 - INFO - Planning phase completed successfully
+2025-09-17 13:10:57,525 - INFO - Executing 5 test cases
+2025-09-17 13:10:57,526 - INFO - Executing test: No Results - Handling
+2025-09-17 13:11:00,271 - INFO - Screenshot saved: evidence\test_0671_before.png
+2025-09-17 13:11:05,145 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:11:11,823 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:11:17,782 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:11:23,562 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:11:32,537 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:11:37,506 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:11:48,780 - INFO - Screenshot saved: evidence\test_0671_after.png
+2025-09-17 13:11:51,469 - INFO - Executing test: No Results - Handling - Non-Existent Products
+2025-09-17 13:11:54,185 - INFO - Screenshot saved: evidence\test_3065_before.png
+2025-09-17 13:11:58,724 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:12:05,068 - INFO - Screenshot saved: evidence\test_3065_after.png
+2025-09-17 13:12:07,688 - INFO - Executing test: COLLABORATIVE TESTING INITIATION
+
+REQUEST Test search functionality and filters in the Blinkit gro
+2025-09-17 13:12:08,485 - INFO - Screenshot saved: evidence\test_5782_before.png
+2025-09-17 13:12:11,185 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:12:19,402 - INFO - Screenshot saved: evidence\test_5782_after.png
+2025-09-17 13:12:22,086 - INFO - Executing test: STRATEGY ANALYSIS For testing the search functionality and filters in the Blinkit grocery delivery
+2025-09-17 13:12:22,921 - INFO - Screenshot saved: evidence\test_6706_before.png
+2025-09-17 13:12:25,779 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:12:31,707 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:12:38,377 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:12:44,098 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:12:50,490 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:12:56,402 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:13:05,425 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:13:10,763 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:13:17,066 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:13:23,203 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:13:29,062 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:13:35,445 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:13:41,616 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:13:48,148 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:13:56,610 - INFO - Screenshot saved: evidence\test_6706_after.png
+2025-09-17 13:13:59,290 - INFO - Executing test: Okay lets refine the evidence collection for these test cases
+2025-09-17 13:14:00,145 - INFO - Screenshot saved: evidence\test_2558_before.png
+2025-09-17 13:14:03,140 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:14:11,834 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-17 13:14:21,331 - INFO - AFC is enabled with max remote calls: 10.
